@@ -1,16 +1,38 @@
-# React + Vite
+# Application Tâches
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Application simple de gestion de tâches (To-Do) faite avec React, Redux et Bootstrap.
 
-Currently, two official plugins are available:
+## Fonctionnalités
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Ajouter une tâche (nom, durée, status)
+- Modifier une tâche
+- Supprimer une tâche
+- Liste des tâches dans un tableau
+- Vérification des tâches en double
+- Interface simple avec Bootstrap
 
-## React Compiler
+## Technologies
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Redux
+- React Router
+- Bootstrap
+- Vite
 
-## Expanding the ESLint configuration
+## Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+```
+
+## Lancement
+
+```bash
+npm run dev
+```
+
+## Build
+
+```bash
+npm run build
+```
